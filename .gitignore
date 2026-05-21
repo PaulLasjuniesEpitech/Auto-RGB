@@ -1,7 +1,40 @@
+# Secrets — ne JAMAIS committer
 .env
+*.pem
+*.key
+*_secret*
+*_credentials*
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+ENV/
+
+# Build / packaging
 dist/
 build/
 *.spec
-.claude
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Claude Code — settings locaux uniquement (settings.json projet est versionné)
+.claude/settings.local.json
